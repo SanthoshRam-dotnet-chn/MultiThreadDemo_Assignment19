@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MultiThreadDemo_Assignment19", "MultiThreadDemo_Assignment19\MultiThreadDemo_Assignment19.csproj", "{E9D57008-AC22-4E45-B04A-23249986D383}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E9D57008-AC22-4E45-B04A-23249986D383}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E9D57008-AC22-4E45-B04A-23249986D383}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E9D57008-AC22-4E45-B04A-23249986D383}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E9D57008-AC22-4E45-B04A-23249986D383}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {80F4C105-EC8F-4BA3-AA85-EB26C112C920}
+	EndGlobalSection
+EndGlobal
